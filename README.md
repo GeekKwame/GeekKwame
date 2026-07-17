@@ -71,26 +71,6 @@ I also bring full-stack development and machine learning into the mix — becaus
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GeekKwame&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeekKwame&layout=compact&hide_border=true" height="165" />
-</p>
-
----
-
-### 🎓 Certifications
-
-- AWS Knowledge: Cloud Essentials — Amazon Web Services
-- The Full Stack — Meta / Coursera
-- Machine Learning With Python — IBM / Coursera
-- Deep Learning & Neural Networks With Keras — IBM / Coursera
-- Django Web Framework — Meta / Coursera
-- System Administration & IT Infrastructure Services — Google / Coursera
-
----
-
 <p align="center">
   <i>Let's build something secure, scalable, and worth shipping. 🚀</i>
 </p>
