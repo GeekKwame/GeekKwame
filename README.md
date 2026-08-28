@@ -19,7 +19,7 @@ I also bring full-stack development and machine learning into the mix — becaus
 
 - 🔭 Currently studying **Cloud Computing & Artificial Intelligence** at Azubi Africa
 - 🌱 Deepening my expertise in **Kubernetes**, **Terraform**, and secure CI/CD architecture
-- 💬 Ask me about **AWS infrastructure, Django REST APIs, or CI/CD security**
+- 💬 Ask me about **AWS infrastructure, Django REST APIs, orCI/CD security**
 - 📫 Reach me at **dogbeblessingkwame@gmail.com**
 
 ---
