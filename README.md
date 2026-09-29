@@ -91,15 +91,6 @@ I am a **Software & Cloud Engineer** based in Accra, Ghana. I design and build f
 
 ---
 
-### 📊 GitHub Activity & Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GeekKwame&show_icons=true&theme=dark&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=94a3b8&icon_color=38bdf8" alt="GeekKwame's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeekKwame&layout=compact&theme=dark&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" />
-</p>
-
----
-
 <p align="center">
   <i>Let's build something secure, scalable, and worth shipping. 🚀</i>
   <br>
