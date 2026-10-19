@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 
-I'm a **Cloud & Backend Engineer** in Accra, Ghana. I build Python and Node.js backends and the AWS infrastructure they run on: declared in **Terraform**, containerised with **Docker**, and shipped through **GitHub Actions** pipelines that use short-lived OIDC credentials instead of stored keys.
+I'm a **Cloud & Backend Engineer** in Accra, Ghana. I build Python and Node.js backends and the AWS infrastructure they run on: declared in **Terraform** or **AWS SAM**, containerised with **Docker**, and deployed through **GitHub Actions** with tests gating every push.
 
 - 💼 **Software Engineer** at **Afarinick Company Limited**, building and maintaining software applications and backend services.
 - 🎯 Previously **Software Engineering Team Lead (internship)** at **AmaliTech**, coordinating delivery, backend APIs, deployments, and testing.
@@ -19,7 +19,7 @@ I'm a **Cloud & Backend Engineer** in Accra, Ghana. I build Python and Node.js b
 - 🛠️ About 3 years of IT support and systems work across **Lerato Consult** and **KNUST**. That operational background shapes how I build: **secure by default, observable, tested, and easy to maintain**.
 - 🎓 BSc Applied Mathematics, **KNUST** · AWS Cloud & AI Program, **Azubi Africa**.
 
-**Currently:** building modular Terraform infrastructure and backend services, and going deeper into event-driven systems and CI/CD security.
+**Currently:** moving my deploy pipelines to OIDC federation, building modular Terraform, and going deeper into event-driven systems and geospatial backends.
 
 **Open to** full-time engineering roles, freelance infrastructure work, and collaborations. Reach me at [dogbeblessingkwame@gmail.com](mailto:dogbeblessingkwame@gmail.com).
 
@@ -55,8 +55,8 @@ I'm a **Cloud & Backend Engineer** in Accra, Ghana. I build Python and Node.js b
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/PostGIS-8996A5?style=flat-square&logo=postgis&logoColor=white" alt="PostGIS" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
@@ -64,7 +64,7 @@ I'm a **Cloud & Backend Engineer** in Accra, Ghana. I build Python and Node.js b
 **Testing & Quality**
 <p>
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
-  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
   <img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
@@ -73,27 +73,27 @@ I'm a **Cloud & Backend Engineer** in Accra, Ghana. I build Python and Node.js b
 
 ### 📌 Featured Projects
 
-**[YɛnCare: Outpatient Clinic & Virtual Queue](https://github.com/GeekKwame/yencare-platform)** · [Live demo](https://yencare-platform.vercel.app/)
-Clinic booking and a live virtual queue for KNUST students, across 70+ screens. Express API with Prisma and PostgreSQL, role-based JWT auth, tiered rate limiting, and 270+ Jest/Supertest specs gating CI.
-`React` `Express` `Prisma` `PostgreSQL` `Jest` `GitHub Actions`
-
 **[Multi-Tenant File Service API](https://github.com/GeekKwame/file-service-server)**
-FastAPI on ECS Fargate that never streams file bytes: clients upload straight to S3 with presigned URLs while the API handles tenant auth, metadata, and isolation in PostgreSQL. Terraform across 12 modules and 3 environments.
+FastAPI on ECS Fargate that never streams file bytes: clients upload straight to S3 with presigned URLs while the API handles tenant auth, metadata, and isolation in PostgreSQL. Terraform across 12 modules and 3 environments; 12 tests with 82% coverage in CI.
 `FastAPI` `PostgreSQL` `SQLAlchemy` `ECS Fargate` `S3` `Terraform`
 
+**[YɛnCare: Clinic Booking & Virtual Queue](https://github.com/GeekKwame/yencare-platform)** · [Live demo](https://yencare-platform.vercel.app/)
+Appointment booking and a live virtual queue for the KNUST Students' Clinic; students check in with a reference code instead of an account. Express and MongoDB, JWT roles for reception, doctors, and admins, per-IP and per-reference rate limiting, and 468 backend tests plus 34 Playwright end-to-end tests in CI. Team of five; I wrote most of the commits.
+`React` `Express` `MongoDB` `JWT` `Playwright` `GitHub Actions`
+
 **[Event-Connect: Serverless Event Registration](https://github.com/GeekKwame/event-registration-system-sam)**
-CloudFront is the only public endpoint: a private S3 origin behind OAC, API Gateway hidden behind a default-deny WAF, Python Lambdas on DynamoDB, SES confirmations, and SNS admin alerts.
+CloudFront is the only public endpoint: a private S3 origin behind OAC, API Gateway hidden behind a default-deny WAF, five Python Lambdas on DynamoDB, SES confirmations, and SNS admin alerts. 19 tests run before every SAM deploy.
 `AWS SAM` `CloudFront` `Lambda` `DynamoDB` `WAF` `SES`
 
 **[KeyLess: AWS Security Scanner](https://github.com/GeekKwame/keyless)**
-Open-source CLI that catches the five AWS mistakes behind most leaked keys and surprise bills: hardcoded credentials, public S3 buckets, static keys in GitHub Actions, admin-everything IAM policies, and missing budget alerts.
-`Python` `AWS` `IAM` `GitHub Actions` `Open Source`
+Open-source CLI that checks for five common AWS mistakes that lead to leaked keys and surprise bills: hardcoded credentials, public S3 buckets, static keys in GitHub Actions, admin-level IAM policies, and missing budget alerts. 42 tests in CI across three Python versions.
+`Python` `boto3` `IAM` `GitHub Actions` `Open Source`
 
-**[Terraformed: Static Site with Zero-Secret Deploys](https://github.com/GeekKwame/terraformed-project)**
-GitHub Actions deploys through AWS OIDC with short-lived STS credentials and no stored access keys. Private S3 behind CloudFront OAC, remote state in S3 with DynamoDB locking.
-`Terraform` `S3` `CloudFront` `IAM OIDC` `GitHub Actions`
+**[KORA: African Music Discovery](https://github.com/GeekKwame/kora-music-player)** · [Live demo](https://kora-music-player.onrender.com)
+Full-length streaming of independent African music through the Audius API, with a player that keeps playing across pages. Django resolves short-lived stream URLs on demand; 90 Django and Node tests run in CI against PostgreSQL.
+`Django` `PostgreSQL` `Audius API` `Render` `GitHub Actions`
 
-**More:** [Smart Task Notifications](https://github.com/GeekKwame/SmartTaskNotificationSystem) (event-driven SAM) · [Student Study Planner](https://github.com/GeekKwame/student-student-planner) (HA AWS capstone) · [PulseVote](https://github.com/GeekKwame/pulsevote) (live polling on EC2 + ALB) · [Asase GIS](https://github.com/GeekKwame/asase-gis) (GeoDjango + PostGIS)
+**More:** [Asase GIS](https://github.com/GeekKwame/asase-gis) (GeoDjango + PostGIS) · [Renal Route](https://github.com/GeekKwame/renal-route) (FastAPI scheduling) · [Smart Task Notifications](https://github.com/GeekKwame/SmartTaskNotificationSystem) (event-driven SAM) · [Terraformed](https://github.com/GeekKwame/terraformed-project) (OIDC deploys with Terraform)
 
 ---
 
